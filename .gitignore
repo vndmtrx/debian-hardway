@@ -1,0 +1,26 @@
+# Ambientes de teste e arquivos locais
+testbed/*.qcow2
+testbed/*.fd
+testbed/*.iso
+testbed/swtpm/
+*.iso
+*.qcow2
+*.raw
+*.img
+*.ppm
+*.png
+
+# Chaves locais / artefatos sensíveis (nunca versionar)
+*.key
+*.pem
+*.crt
+*.der
+*.esl
+*.auth
+*.tar.bz2.gpg
+
+# Temporários e logs
+*.retry
+*.log
+.cache/
+__pycache__/
